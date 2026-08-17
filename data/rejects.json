@@ -1,0 +1,180 @@
+[
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Text Generation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Code Generation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Image Generation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Video Generation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Music Generation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Voice Cloning",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Speech Recognition",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Summarization",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Translation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Question Answering",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Image Classification",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Object Detection",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Semantic Search",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Fine-Tuning",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Agentic Automation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Data Extraction",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Code Review",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Recommendation",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Anomaly Detection",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "stage": "cleaning",
+    "reason": "missing url",
+    "entity_type": "task",
+    "name": "Robotic Control",
+    "source": "AI Orbit Task Taxonomy"
+  },
+  {
+    "tier": 1,
+    "reason": "exact_hash",
+    "name": "prompts.chat",
+    "entity_type": "repository"
+  },
+  {
+    "tier": 1,
+    "reason": "exact_hash",
+    "name": "LLMs-from-scratch",
+    "entity_type": "repository"
+  },
+  {
+    "tier": 1,
+    "reason": "exact_hash",
+    "name": "AutoGPT",
+    "entity_type": "repository"
+  },
+  {
+    "tier": 1,
+    "reason": "exact_hash",
+    "name": "prompts.chat",
+    "entity_type": "repository"
+  },
+  {
+    "tier": 1,
+    "reason": "exact_hash",
+    "name": "transformers",
+    "entity_type": "repository"
+  },
+  {
+    "tier": 3,
+    "reason": "fuzzy_name_flagged_for_review",
+    "similarity": 0.875,
+    "a": "AI-For-Beginners",
+    "b": "ML-For-Beginners",
+    "entity_type": "repository"
+  }
+]

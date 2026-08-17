@@ -1,0 +1,24 @@
+{
+  "run_at": "2026-08-17T02:03:01.351661+00:00",
+  "elapsed_seconds": 6.34,
+  "raw_discovered": 96,
+  "final_entity_count": 71,
+  "final_relationship_count": 14,
+  "entities_by_type": {
+    "repository": 19,
+    "company": 17,
+    "mcp": 16,
+    "tool": 5,
+    "creative": 4,
+    "robot": 3,
+    "device": 3,
+    "collection": 3,
+    "personal": 1
+  },
+  "relationships_by_predicate": {
+    "develops": 14
+  },
+  "total_rejected": 20,
+  "merge_events": 6,
+  "within_target_range": false
+}

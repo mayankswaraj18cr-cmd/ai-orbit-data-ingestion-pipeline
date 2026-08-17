@@ -1,0 +1,114 @@
+[
+  {
+    "id": "7490944d-6452-552c-bced-435806462c01",
+    "subject_id": "b7242114-4901-51b9-ac2f-5aa1fe18c483",
+    "predicate": "develops",
+    "object_id": "755ceecc-829d-5471-8ff8-879055d6124b",
+    "confidence": 0.65,
+    "evidence": "company name 'Hugging Face' referenced in entity name/description/url"
+  },
+  {
+    "id": "ae03246e-85e2-5674-8a6f-af7a1f35560c",
+    "subject_id": "2d1e6e3b-5381-5e45-8969-260a00f5c29e",
+    "predicate": "develops",
+    "object_id": "e1bc6373-3250-57e9-bd4b-a2cd0158f12b",
+    "confidence": 0.97,
+    "evidence": "metadata field matched company name 'Microsoft'"
+  },
+  {
+    "id": "1b7ba7c2-5de3-5335-96de-84d1b3953d18",
+    "subject_id": "b7242114-4901-51b9-ac2f-5aa1fe18c483",
+    "predicate": "develops",
+    "object_id": "17fffeaf-4bd3-54cf-805d-5497afb25e12",
+    "confidence": 0.65,
+    "evidence": "company name 'Hugging Face' referenced in entity name/description/url"
+  },
+  {
+    "id": "fd3315c0-dcfb-5f24-ba42-f46d0ce7b1bd",
+    "subject_id": "2d1e6e3b-5381-5e45-8969-260a00f5c29e",
+    "predicate": "develops",
+    "object_id": "43edfa29-dcfc-5bc2-8d26-e76de4a9af4e",
+    "confidence": 0.97,
+    "evidence": "metadata field matched company name 'Microsoft'"
+  },
+  {
+    "id": "f020a162-f7ff-5502-b3c6-8dc0e080a10f",
+    "subject_id": "2d1e6e3b-5381-5e45-8969-260a00f5c29e",
+    "predicate": "develops",
+    "object_id": "1dadd001-8f0b-5da7-8903-40e11c6684bb",
+    "confidence": 0.97,
+    "evidence": "metadata field matched company name 'Microsoft'"
+  },
+  {
+    "id": "f9bb0d74-d355-5acf-9592-d38028f215a2",
+    "subject_id": "6bf950f1-3fa1-538d-a48f-1d3cc41be322",
+    "predicate": "develops",
+    "object_id": "1b54c777-e213-5ba9-861a-3cb529d7974d",
+    "confidence": 0.65,
+    "evidence": "company name 'OpenAI' referenced in entity name/description/url"
+  },
+  {
+    "id": "22dccbf9-7176-5468-bb57-95ad6dcf9584",
+    "subject_id": "23fca0ff-4998-5506-a2d5-066826e9ea3f",
+    "predicate": "develops",
+    "object_id": "31579408-5af5-5d4a-8f5a-49bbacc5db50",
+    "confidence": 0.65,
+    "evidence": "company name 'Anthropic' referenced in entity name/description/url"
+  },
+  {
+    "id": "f8fda725-c868-5bdc-89b5-dedefd4283e2",
+    "subject_id": "166c9f9c-e4c9-525b-be0c-28e85b188a09",
+    "predicate": "develops",
+    "object_id": "cd5b1925-d1fb-5325-b392-078f1d412c4a",
+    "confidence": 0.65,
+    "evidence": "company name 'Perplexity' referenced in entity name/description/url"
+  },
+  {
+    "id": "779b476e-ae27-59b4-872b-c145146a743a",
+    "subject_id": "c267cf93-8709-57dd-9e6b-31d3041a9a15",
+    "predicate": "develops",
+    "object_id": "e87a24a2-5d2d-5421-b065-152aa83753a5",
+    "confidence": 0.65,
+    "evidence": "company name 'Runway' referenced in entity name/description/url"
+  },
+  {
+    "id": "818caa6d-931b-5f71-9f12-3dfcb7fd371a",
+    "subject_id": "6283edea-781c-5282-b3c4-54c2a2bb4f2b",
+    "predicate": "develops",
+    "object_id": "1c9550a1-b715-5a81-9a8d-1fe80ab9709d",
+    "confidence": 0.65,
+    "evidence": "company name 'ElevenLabs' referenced in entity name/description/url"
+  },
+  {
+    "id": "faf312f5-0622-5bda-96f5-c4a2946e7f5f",
+    "subject_id": "8f620995-cc8a-5dbb-9b1e-ecd61c738938",
+    "predicate": "develops",
+    "object_id": "2718e522-4d38-5ffa-89cc-a1f07fd56761",
+    "confidence": 0.65,
+    "evidence": "company name 'Boston Dynamics' referenced in entity name/description/url"
+  },
+  {
+    "id": "d196757f-2db5-5d7d-b5d4-ac90cce27082",
+    "subject_id": "b10eb2c7-7307-5e46-90f2-45e7cbade744",
+    "predicate": "develops",
+    "object_id": "b3bc6930-5db6-541c-8773-0b4677ab7342",
+    "confidence": 0.65,
+    "evidence": "company name 'Figure' referenced in entity name/description/url"
+  },
+  {
+    "id": "e148e79f-48dd-5481-8647-fb5ea1e6d4e4",
+    "subject_id": "3e5096c3-c8c2-5853-8a4d-b7c22eab60bb",
+    "predicate": "develops",
+    "object_id": "dffeff91-2837-5962-8b15-ef44bdf83db3",
+    "confidence": 0.65,
+    "evidence": "company name 'Unitree' referenced in entity name/description/url"
+  },
+  {
+    "id": "04cd8142-b4ca-524c-a4cf-73e6edf08c82",
+    "subject_id": "e4368989-2471-5f2b-8fea-629c17990e5a",
+    "predicate": "develops",
+    "object_id": "190a8b2b-8b2d-5796-be16-67675979e78d",
+    "confidence": 0.65,
+    "evidence": "company name 'NVIDIA' referenced in entity name/description/url"
+  }
+]
